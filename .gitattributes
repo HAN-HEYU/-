@@ -1,4 +1,4 @@
 * text=auto eol=lf
-results/*.csv -text !eol whitespace=cr-at-eol
+results/**/*.csv -text !eol whitespace=cr-at-eol
 docs/*.pptx binary
 docs/*.docx binary

@@ -1,0 +1,13 @@
+/.venv/
+/.vscode/
+**/__pycache__/
+/.pytest_cache/
+/experiment_module1/third_party/
+/experiment_module1/outputs/
+*.zip
+*.npz
+*.dat
+*.jpg
+*.jpeg
+*.mp4
+~$*

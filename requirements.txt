@@ -1,0 +1,6 @@
+numpy==2.4.6
+scipy==1.17.1
+opencv-contrib-python-headless==5.1.0.95
+dlib-bin==20.0.1.post1
+EMD-signal==1.6.4
+scikit-learn==1.9.0

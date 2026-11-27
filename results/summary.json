@@ -1,0 +1,178 @@
+{
+  "upstream_revision": "b03fe41fad509ff1d6ae810797a2fff10457bf14",
+  "frame_axis": "source_jpg_number",
+  "calibrated_parameters": [
+    {
+      "test_subject": "spNO.160",
+      "train_subjects": [
+        "spNO.172"
+      ],
+      "low_pass_hz": 3.5,
+      "boundaries": "valley",
+      "scoring": "contrast",
+      "train_score_quantile": 0.99,
+      "score_threshold": 4.636015330107101,
+      "development_f1": 0.21052631578947367,
+      "development_tp": 4,
+      "development_fp": 24,
+      "development_fn": 6
+    },
+    {
+      "test_subject": "spNO.172",
+      "train_subjects": [
+        "spNO.160"
+      ],
+      "low_pass_hz": 5.0,
+      "boundaries": "17_frames",
+      "scoring": "contrast",
+      "train_score_quantile": 0.93,
+      "score_threshold": 6.050141279940567,
+      "development_f1": 0.3037974683544304,
+      "development_tp": 36,
+      "development_fp": 144,
+      "development_fn": 21
+    }
+  ],
+  "context_experiment": [
+    {
+      "test_subject": "spNO.160",
+      "weight": 1.0,
+      "cutoff": 0.8,
+      "development_f1": 0.3076923076923077
+    },
+    {
+      "test_subject": "spNO.172",
+      "weight": 0.5,
+      "cutoff": 0.6,
+      "development_f1": 0.39705882352941174
+    }
+  ],
+  "results": [
+    {
+      "method": "repository",
+      "subject": "all",
+      "tiou": 0.5,
+      "videos": 26,
+      "tp": 0,
+      "fp": 59,
+      "fn": 67,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "onset_mae": null,
+      "offset_mae": null
+    },
+    {
+      "method": "repository",
+      "subject": "spNO.160",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 0,
+      "fp": 46,
+      "fn": 57,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "onset_mae": null,
+      "offset_mae": null
+    },
+    {
+      "method": "repository",
+      "subject": "spNO.172",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 0,
+      "fp": 13,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "onset_mae": null,
+      "offset_mae": null
+    },
+    {
+      "method": "calibrated_loso",
+      "subject": "all",
+      "tiou": 0.5,
+      "videos": 26,
+      "tp": 36,
+      "fp": 253,
+      "fn": 31,
+      "precision": 0.1245674740484429,
+      "recall": 0.5373134328358209,
+      "f1": 0.20224719101123595,
+      "onset_mae": 1.8888888888888888,
+      "offset_mae": 3.3333333333333335
+    },
+    {
+      "method": "calibrated_loso",
+      "subject": "spNO.160",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 34,
+      "fp": 240,
+      "fn": 23,
+      "precision": 0.12408759124087591,
+      "recall": 0.5964912280701754,
+      "f1": 0.2054380664652568,
+      "onset_mae": 1.8235294117647058,
+      "offset_mae": 3.411764705882353
+    },
+    {
+      "method": "calibrated_loso",
+      "subject": "spNO.172",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 2,
+      "fp": 13,
+      "fn": 8,
+      "precision": 0.13333333333333333,
+      "recall": 0.2,
+      "f1": 0.16,
+      "onset_mae": 3.0,
+      "offset_mae": 2.0
+    },
+    {
+      "method": "context_loso",
+      "subject": "all",
+      "tiou": 0.5,
+      "videos": 26,
+      "tp": 1,
+      "fp": 24,
+      "fn": 66,
+      "precision": 0.04,
+      "recall": 0.014925373134328358,
+      "f1": 0.021739130434782608,
+      "onset_mae": 0.0,
+      "offset_mae": 2.0
+    },
+    {
+      "method": "context_loso",
+      "subject": "spNO.160",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 1,
+      "fp": 17,
+      "fn": 56,
+      "precision": 0.05555555555555555,
+      "recall": 0.017543859649122806,
+      "f1": 0.02666666666666667,
+      "onset_mae": 0.0,
+      "offset_mae": 2.0
+    },
+    {
+      "method": "context_loso",
+      "subject": "spNO.172",
+      "tiou": 0.5,
+      "videos": 13,
+      "tp": 0,
+      "fp": 7,
+      "fn": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "onset_mae": null,
+      "offset_mae": null
+    }
+  ]
+}

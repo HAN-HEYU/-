@@ -1,0 +1,49 @@
+{
+  "method_version": "long-context-v2",
+  "settings": [
+    {
+      "test_subject": "spNO.160",
+      "method": "threshold_only",
+      "weight": 0.0,
+      "threshold_scale": 1.2,
+      "dev_baseline_candidates": 12,
+      "dev_baseline_tp": 2,
+      "dev_tp": 2,
+      "dev_fp": 7,
+      "dev_fn": 8
+    },
+    {
+      "test_subject": "spNO.160",
+      "method": "long_context",
+      "weight": 0.15,
+      "threshold_scale": 1.0,
+      "dev_baseline_candidates": 12,
+      "dev_baseline_tp": 2,
+      "dev_tp": 2,
+      "dev_fp": 9,
+      "dev_fn": 8
+    },
+    {
+      "test_subject": "spNO.172",
+      "method": "threshold_only",
+      "weight": 0.0,
+      "threshold_scale": 1.0,
+      "dev_baseline_candidates": 0,
+      "dev_baseline_tp": 0,
+      "dev_tp": 0,
+      "dev_fp": 0,
+      "dev_fn": 57
+    },
+    {
+      "test_subject": "spNO.172",
+      "method": "long_context",
+      "weight": 0.0,
+      "threshold_scale": 1.0,
+      "dev_baseline_candidates": 0,
+      "dev_baseline_tp": 0,
+      "dev_tp": 0,
+      "dev_fp": 0,
+      "dev_fn": 57
+    }
+  ]
+}

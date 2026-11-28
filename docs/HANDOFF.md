@@ -45,6 +45,10 @@ powershell -NoProfile -ExecutionPolicy Bypass -File scripts/setup_upstream.ps1
 
 重新校准会读取人工区间并输出 `calibration_grid.csv`、`calibrated_loso_predictions.csv`、逐事件匹配和 `metrics.csv`。加 `--context-rescore` 可以运行区域上下文复核实验。交接的主结果采用区域峰值校准。
 
+## 接入改进版 v2
+
+改进版在同步硬筛和时长筛选之后加入长时间尺度复核。下游可直接使用 [v2 的 98 条候选](../results/long_context_v2/predictions.csv)；帧号字段与原结果一致。跑完窗口光流提取后，按 [v2 复跑说明](LONG_CONTEXT_V2.md#使用锁定参数复跑)使用锁定权重生成预测。
+
 ## 已锁定的评测设置
 
 | 开发被试 | 测试被试 | 低通频率 | 取边界方式 | 分数门槛 |
